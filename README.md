@@ -1,5 +1,4 @@
-# linux-aws-system-monitor
-Automated Linux System Health Check and AWS Log Backup Script
+
 # Linux System Health Monitor & AWS Backup Automation
 
 A simple, production-ready Shell Script designed for IT Support Engineers and Cloud System Administrators to automate daily Linux system checks and log archiving.
