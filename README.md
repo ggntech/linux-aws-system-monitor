@@ -12,6 +12,6 @@ A simple, production-ready Shell Script designed for IT Support Engineers and Cl
 ## 🚀 How to Use
 
 1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/ggntech/linux-aws-system-monitor.git](https://github.com/ggntech/linux-aws-system-monitor.git)
-   cd linux-aws-system-monitor
+```bash
+git clone https://github.com/ggntech/linux-aws-system-monitor.git
+cd linux-aws-system-monitor
